@@ -8,9 +8,18 @@ gsap.registerPlugin(ScrollTrigger)
 
 const projects = [
   {
+    number: '04',
+    title: 'Professional Portfolio',
+    type: 'Personal Project · Dec 2026',
+    description: 'Responsive React application with component-based architecture, GSAP animations, Git version control and Vercel deployment.',
+    skills: ['React.js', 'Vite', 'GSAP', 'Vercel'],
+    link: 'https://github.com/saivivek07/professional-portfolio',
+    symbol: '</>'
+  },
+  {
     number: '01',
     title: 'Personal Expense Tracker',
-    type: 'Personal Project',
+    type: 'Personal Project · Dec 2026',
     description:
       'A Python application for managing income, tracking expenses, analyzing spending patterns and exporting financial reports.',
     skills: ['Python', 'JSON', 'CSV', 'Unit Testing'],
@@ -20,7 +29,7 @@ const projects = [
   {
     number: '02',
     title: 'ARETE',
-    type: 'University Capstone',
+    type: 'University Capstone · Aug 2026 – Present',
     description:
       'A collaborative adaptive obstacle game developed for psychology research, focused on participant performance and reaction-time data collection.',
     skills: ['Python', 'Game Development', 'Testing'],
@@ -29,7 +38,7 @@ const projects = [
   {
     number: '03',
     title: 'Interactive Math Quiz',
-    type: 'Academic Project',
+    type: 'Academic Project · Aug – Dec 2025',
     description:
       'An interactive educational application with intuitive navigation, mathematical questions and user-interface functionality.',
     skills: ['Python', 'C++', 'UI Development'],
@@ -39,20 +48,75 @@ const projects = [
 
 const skillGroups = [
   {
-    title: 'Programming',
-    skills: ['Python', 'C++', 'C', 'Java', 'SQL']
+    "title": "Programming",
+    "skills": [
+      "Python",
+      "Java",
+      "C++",
+      "JavaScript",
+      "SQL",
+      "Rust (Foundational)"
+    ]
   },
   {
-    title: 'Frontend Development',
-    skills: ['React', 'HTML', 'CSS', 'JavaScript']
+    "title": "AI & Machine Learning",
+    "skills": [
+      "Machine Learning",
+      "Deep Learning",
+      "NLP",
+      "LLMs",
+      "Transformers",
+      "Generative AI",
+      "Model Evaluation"
+    ]
   },
   {
-    title: 'Technical Interests',
-    skills: ['Artificial Intelligence', 'Machine Learning', 'Automation', 'Software Testing']
+    "title": "Web Development",
+    "skills": [
+      "React.js",
+      "HTML",
+      "CSS",
+      "Vite",
+      "GSAP",
+      "REST APIs"
+    ]
   },
   {
-    title: 'Tools',
-    skills: ['Git', 'GitHub', 'VS Code', 'Microsoft Excel']
+    "title": "Cloud & DevOps Fundamentals",
+    "skills": [
+      "AWS",
+      "EC2",
+      "S3",
+      "IAM",
+      "Lambda",
+      "VPC",
+      "Linux",
+      "Git",
+      "GitHub",
+      "CI/CD",
+      "Vercel"
+    ]
+  },
+  {
+    "title": "Testing & Security",
+    "skills": [
+      "Automated Testing",
+      "Debugging",
+      "Build Validation",
+      "Authentication",
+      "Encryption",
+      "Network Security"
+    ]
+  },
+  {
+    "title": "Automation & Data",
+    "skills": [
+      "AI-Assisted Development",
+      "Business Process Automation",
+      "Data Processing",
+      "OOP",
+      "Databases"
+    ]
   }
 ]
 
@@ -62,21 +126,21 @@ const experience = [
     company: 'University of North Texas',
     date: 'Aug 2026 — Present',
     description:
-      'Supporting students through mentorship, academic guidance and campus engagement.'
+      'Conducting individual mentoring sessions, tracking student progress and supporting academic success through goal-setting and follow-ups.'
   },
   {
-    role: 'Career Readiness Peer Mentor',
+    role: 'Career Center Mentor',
     company: 'University of North Texas',
-    date: 'Current Experience',
+    date: 'Aug 2024 — Present',
     description:
-      'Leading a team of 11 peer mentors and supporting students with professional development, resumes and interview preparation.'
+      'Leading a team of 11 peer mentors, coordinating training and scheduling, and supporting career readiness and professional development.'
   },
   {
-    role: 'Software Development Volunteer',
+    role: 'Software Developer',
     company: 'Anitha Granites, India',
-    date: 'Sep 2023 — Jan 2024',
+    date: 'Nov 2023 — May 2024',
     description:
-      'Developed and maintained a C++ payroll application to support employee payroll calculations and administrative workflows.'
+      'Developed and maintained a C++ payroll application to automate employee pay calculations and reduce manual administrative work; diagnosed software defects and supported business workflows.'
   }
 ]
 
@@ -164,13 +228,13 @@ function App() {
             </h1>
 
             <h2 className="hero-animate">
-              Technology. Leadership. Problem-solving.
+              AI. Software. Cloud & Automation.
             </h2>
 
             <p className="hero-description hero-animate">
               Computer Science student at the University of North Texas,
-              exploring software development, artificial intelligence
-              and practical business solutions.
+              pursuing an Artificial Intelligence Certificate and building practical
+              software solutions while expanding my AI, cloud and automation skills.
             </p>
 
             <div className="actions hero-animate">
@@ -328,8 +392,8 @@ function App() {
             <span>something meaningful.</span>
           </h2>
           <p>
-            Interested in software development, AI and opportunities
-            to learn and contribute.
+            Seeking Summer 2027 internships and new graduate opportunities in
+            software engineering, AI/ML, cloud engineering and intelligent automation.
           </p>
 
           <div className="actions">
